@@ -27,15 +27,15 @@ function RecommendationPage() {
   return (
     <div className="space-y-8">
       <PageIntro
-        eyebrow="页面 6 / 处置建议与解释"
+        eyebrow="处置建议"
         title="面向市民的正式结论与解释路径"
-        description="页面语言强调政务边界，不直接替代行政裁定，同时尽可能让市民理解“为什么这样建议、下一步该怎么做”。"
-        highlight="官方正式 + 智能辅助"
+        description="以下内容用于帮助说明当前判断的依据、建议采取的后续步骤，以及群众可能关心的问题。"
+        highlight="正式结论 · 依据链 · 问题解释"
         aside={
           <div className="rounded-[1.7rem] border border-white/16 bg-[linear-gradient(180deg,rgba(7,20,40,0.97),rgba(12,32,60,0.92))] p-5 text-white shadow-[0_30px_90px_rgba(8,16,34,0.28)]">
             <StatusBadge status="done" label="建议已生成" className="border-white/12 bg-white/6 text-white" />
             <p className="mt-4 text-sm leading-7 text-white/76">
-              这一页把结论、依据链和辅助问答统一到正式系统表达中，避免出现聊天玩具感。
+              结论、依据链和补充说明已整理到同一口径下，便于对外解释与内部沟通。
             </p>
           </div>
         }
@@ -74,7 +74,7 @@ function RecommendationPage() {
           </SectionCard>
         </div>
 
-        <SectionCard eyebrow="辅助问答" title="AI 解释助手" description="以简洁问答补充解释，但仍保持正式、克制。">
+        <SectionCard eyebrow="辅助问答" title="智能答疑助手" description="以简洁问答补充解释，但仍保持正式、克制。">
           <div className="space-y-4">
             {recommendationResult.assistantQA.map((item) => (
               <div key={item.question} className="rounded-[1.35rem] border border-[rgba(18,44,79,0.08)] bg-[linear-gradient(180deg,rgba(255,255,255,0.96),rgba(247,250,255,0.88))] px-4 py-4 shadow-[0_18px_36px_rgba(18,44,79,0.06)]">
@@ -91,7 +91,7 @@ function RecommendationPage() {
 
       <div className="flex justify-end">
         <Button onClick={() => navigate({ to: "/report" })}>
-          查看材料生成结果
+          查看材料整理结果
           <ArrowRight className="size-4" />
         </Button>
       </div>

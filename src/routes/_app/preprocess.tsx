@@ -37,15 +37,15 @@ function PreprocessPage() {
   return (
     <div className="space-y-8">
       <PageIntro
-        eyebrow="页面 3 / 诉求预处理"
-        title="系统已完成诉求结构化提取"
-        description="此页重点展示系统对原始诉求的结构化理解能力。所有结果由前端 mock 数据生成，但保持正式系统的表达风格与版式。"
-        highlight="进入深度分析前的统一整理"
+        eyebrow="结构整理"
+        title="诉求信息已完成结构化整理"
+        description="系统已根据原始表述提取核心诉求、事项类型、涉及主体和争议焦点，便于后续统一研判。"
+        highlight="核心诉求 · 争议焦点 · 时间链条"
         aside={
           <div className="rounded-[1.7rem] border border-white/16 bg-[linear-gradient(180deg,rgba(7,20,40,0.97),rgba(12,32,60,0.92))] p-5 text-white shadow-[0_30px_90px_rgba(8,16,34,0.28)]">
             <StatusBadge status="done" label="预处理完成" className="border-white/12 bg-white/6 text-white" />
             <p className="mt-4 text-sm leading-7 text-white/76">
-              当前结果展示为系统对原始诉求的结构化理解，为后续多智能体分析提供统一的案件画像。
+              当前结果用于形成统一案件画像，为后续协同研判提供同一份基础信息。
             </p>
           </div>
         }
@@ -94,7 +94,7 @@ function PreprocessPage() {
 
       <div className="flex justify-end">
         <Button onClick={() => navigate({ to: "/agents" })}>
-          进入多智能体协同分析
+          进入协同研判
           <ArrowRight className="size-4" />
         </Button>
       </div>

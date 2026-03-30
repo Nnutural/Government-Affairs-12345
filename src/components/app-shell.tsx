@@ -26,7 +26,7 @@ export function AppShell() {
             </div>
             <div>
               <p className="text-[10px] font-semibold uppercase tracking-[0.34em] text-[var(--gov-blue)]/70">
-                Gov Intelligence Demo
+                Civic Intelligence
               </p>
               <h1 className="text-xl font-semibold tracking-[-0.03em] text-[var(--gov-navy)]">
                 {appConfig.name}
@@ -39,12 +39,12 @@ export function AppShell() {
 
           <div className="hidden items-center gap-3 lg:flex">
             <div className="rounded-full border border-[rgba(31,77,143,0.12)] bg-white/70 px-4 py-2 text-xs font-medium text-muted-foreground shadow-[0_8px_24px_rgba(16,43,82,0.06)]">
-              <span className="mr-2 font-semibold text-[var(--gov-blue)]">模式</span>
-              答辩演示 / 单案例主线
+              <span className="mr-2 font-semibold text-[var(--gov-blue)]">办理模式</span>
+              诉求受理 / 协同研判
             </div>
             <div className="rounded-full border border-[rgba(46,127,137,0.16)] bg-white/70 px-4 py-2 text-xs font-medium text-muted-foreground shadow-[0_8px_24px_rgba(16,43,82,0.06)]">
               <span className="mr-2 font-semibold text-[var(--gov-teal)]">状态</span>
-              智能分析就绪
+              平台运行稳定
             </div>
           </div>
         </div>

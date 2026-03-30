@@ -220,7 +220,7 @@ export const recommendationResult: RecommendationResult = {
   assistantQA: [
     {
       question: "为什么不能直接按新政策办？",
-      answer: "因为系统识别到您住房可能涉及既往福利性政策，是否可叠加适用需由主管部门按细则核验，热线和演示系统不直接替代裁定。",
+      answer: "因为系统识别到您住房可能涉及既往福利性政策，是否可叠加适用需由主管部门按细则核验，热线平台不直接替代裁定。",
     },
     {
       question: "是不是完全不能享受新政策？",

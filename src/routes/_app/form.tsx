@@ -69,15 +69,15 @@ function FormPage() {
   return (
     <div className="space-y-8">
       <PageIntro
-        eyebrow="页面 2 / 诉求填写"
+        eyebrow="诉求录入"
         title="请录入诉求信息"
-        description="页面模拟真实诉求录入场景，支持手动填写与示例案例一键填充。当前只做前端演示所需的基础校验与本地状态保存。"
-        highlight="成熟政务平台入口"
+        description="请补充事项标题、发生时间、所属领域与详细情况。也可以先载入参考案例，再根据实际情况调整内容。"
+        highlight="信息完整 · 表达清楚 · 便于研判"
         aside={
           <div className="rounded-[1.7rem] border border-white/16 bg-[linear-gradient(180deg,rgba(7,20,40,0.97),rgba(12,32,60,0.92))] p-5 text-white shadow-[0_30px_90px_rgba(8,16,34,0.28)]">
-            <StatusBadge status="info" label={mode === "guided-demo" ? "示例案例模式" : "手动填写模式"} className="border-white/12 bg-white/6 text-white" />
+            <StatusBadge status="info" label={mode === "guided-demo" ? "参考案例已载入" : "自行录入"} className="border-white/12 bg-white/6 text-white" />
             <p className="mt-4 text-sm leading-7 text-white/76">
-              保持真实诉求录入的稳重感，同时增强入口按钮、表单层次和侧边提示区的专业观感。
+              信息越完整，后续对政策边界、风险影响和处置路径的整理就越准确。
             </p>
           </div>
         }
@@ -166,22 +166,22 @@ function FormPage() {
               <div className="flex flex-wrap gap-3">
                 <Button type="button" variant="outline" onClick={handleFillDemo}>
                   <Wand2 className="size-4" />
-                  示例案例一键填充
+                  载入参考案例
                 </Button>
                 <Button type="submit">
                   <FilePlus2 className="size-4" />
-                  开始智能分析
+                  提交并进入研判
                 </Button>
               </div>
             </form>
           </Form>
         </SectionCard>
 
-        <SectionCard eyebrow="辅助说明" title="当前模式" description="根据 PRD，统一支持两种进入方式。">
+        <SectionCard eyebrow="辅助说明" title="录入方式" description="支持直接录入与参考案例两种方式。">
           <div className="space-y-4 text-sm leading-7 text-[var(--ink-soft)]">
-            <p>当前模式：{mode === "guided-demo" ? "示例案例模式" : "手动填写模式"}</p>
-            <p>示例案例模式下，系统会自动填充预置案例，方便答辩演示快速进入后续链路。</p>
-            <p>手动填写模式下，即使内容变化，后续仍采用统一的 mock 分析逻辑进行结构化展示。</p>
+            <p>当前方式：{mode === "guided-demo" ? "参考案例录入" : "自行录入"}</p>
+            <p>参考案例适合快速了解平台整理逻辑，也可以在载入后继续修改具体内容。</p>
+            <p>自行录入适合直接提交当前事项信息，系统会按统一结构整理后续研判内容。</p>
           </div>
         </SectionCard>
       </div>
